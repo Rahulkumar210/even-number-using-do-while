@@ -1,0 +1,18 @@
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        System.out.println("enter number ");
+        Scanner ab=new Scanner(System.in);
+        int a=ab.nextInt();
+        int i=0;
+        do{
+            i++;
+
+            if(i%2==0){
+                System.out.println(i);
+        
+            }
+        }while(i<=a);
+        
+    }
+}
